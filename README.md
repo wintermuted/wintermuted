@@ -14,5 +14,6 @@ I build web apps and developer tools. Start with [Go By Transit](https://winterm
 - [Game of Life](https://wintermuted.github.io/game-of-life/) — Draw a pattern, change the rules and share the board.
 - [Inventory](https://wintermuted.github.io/inventory/) — Check what you can cook with the ingredients and tools you have. Data stays in this browser.
 - [Lit RPG Adventures](https://wintermuted.github.io/litrpg-cyoa/) — Play branching gamebooks written in Markdown and YAML.
-- [Icon Builder](https://github.com/wintermuted/icon-builder) — Review AI-assisted SVG changes alongside generated PNGs and screenshots.
+- [Icon Builder](https://wintermuted.github.io/icon-builder/) — Review AI-assisted SVG changes alongside generated PNGs and screenshots.
 - [Wintermuted UI](https://wintermuted.github.io/wintermuted-ui/showcase/) — Explore the shared CSS theme and optional React components.
+- [Playdate MCP](https://github.com/wintermuted/playdate-mcp) — Let a coding agent compile Playdate games, launch the simulator and run Lua tests.
