@@ -13,7 +13,7 @@ I build web apps and developer tools. Start with [Go By Transit](https://www.jny
 
 - [Game of Life](https://www.jnyeholt.dev/projects/game-of-life/) — A simulator for drawing patterns, changing the rules and sharing the board.
 - [Inventory](https://www.jnyeholt.dev/projects/inventory/) — An app that shows what you can cook with the ingredients and tools you have. Data stays in your browser.
-- [Lit RPG Adventures](https://github.com/wintermuted/litrpg-cyoa) — Branching gamebooks written in Markdown and YAML.
+- [Lit RPG Adventures](https://litrpg-cyoa.jnyeholt.io/) — Branching gamebooks written in Markdown and YAML.
 - [Icon Builder](https://icon-builder.jnyeholt.io/) — Review AI-assisted SVG changes alongside generated PNGs and screenshots.
 - [Wintermuted UI](https://www.jnyeholt.dev/projects/wintermuted-ui-theme/) — Explore the shared CSS theme and optional React components.
 - [Playdate MCP](https://github.com/wintermuted/playdate-mcp) — Let a coding agent compile Playdate games, launch the simulator and run Lua tests.
